@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="icon" href="https://cdn-icons-png.flaticon.com/512/3135/3135715.png">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Interview coach</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+   <div class="chat-container">
+    <div class="header">
+    <h1>🎯AceMyInterview</h1>
+    <p>Practice interviews and improve your confidence</p>
+</div>
+    <div id="chat-box">
+            <div class="bot-message">
+                Hello! I am your AI Interview Coach.
+            </div>
+   </div>
+    <div class="input-area">
+            <input
+                type="text"
+                id="user-input"
+                placeholder="Type your answer here..."
+            >
+
+            <button id="send-btn">
+                Send
+            </button>
+            <button id="reset-btn">
+        New Interview
+    </button>
+        </div>
+    </div>
+    <script src="{{ url_for('static', filename='js/script.js') }}"></script>
+</body>
+</html>
